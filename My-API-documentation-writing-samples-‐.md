@@ -1,5 +1,5 @@
 This is the technical writing portfolio of ms. 
-sample stripe api documentation
+# sample stripe api documentation
 ## Introduction
 what is stripe. what's this API all about. Use this API for financial managed of online stores. 
 ## How to connect to the stripe API
