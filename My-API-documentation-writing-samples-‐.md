@@ -81,5 +81,5 @@ Response Code `200: OK`
 
 #### Parameters: 
 
-`Parameter1` - this is when it should be used. Type; optional/mandatory. do we have prefixed values.
+`Parameter1` - This is when it should be used. Type; optional/mandatory. Do we have prefixed values.
 
