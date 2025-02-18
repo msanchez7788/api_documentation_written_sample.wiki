@@ -16,10 +16,12 @@ Authorization: curl https://api.stripe.com/v1/charges \
 ## Requests and Responses of the Stripe API
 What are the requests you can use. 
 What can you expect as a response. 
+400 Bad Request
 
 ## Functionality
 What can one do using the stripe API. 
-As a developer you can use it to create balances, balance transactions, chargers, and events. 
+* As a developer you can use it to create balances, balance transactions, chargers, and events. 
+* Learn about balances.
 
 ### Balance
 You can use the balance request to find out what the budget is on a credit card. 
@@ -29,6 +31,7 @@ End point for this operation:
 
 `{{baseUrl}}/v1/balance`
 
+#### Responses
 Responses will return standard codes.
 
 Response Code `200: OK`
@@ -75,3 +78,8 @@ Response Code `200: OK`
         `}`
     `]`
 `}`
+
+#### Parameters: 
+
+`Parameter1` - this is when it should be used. Type; optional/mandatory. do we have prefixed values.
+
