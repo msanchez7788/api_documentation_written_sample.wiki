@@ -24,6 +24,54 @@ As a developer you can use it to create balances, balance transactions, chargers
 ### Balance
 You can use the balance request to find out what the budget is on a credit card. 
 
-GET operation is possible only for this request:
+`GET` operation is possible only for this request:
 End point for this operation: 
-{{baseUrl}}/v1/balance
+
+`{{baseUrl}}/v1/balance`
+
+Responses will return standard codes.
+
+Response Code `200: OK`
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
