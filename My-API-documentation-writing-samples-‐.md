@@ -20,3 +20,10 @@ What can you expect as a response.
 ## Functionality
 What can one do using the stripe API. 
 As a developer you can use it to create balances, balance transactions, chargers, and events. 
+
+### Balance
+You can use the balance request to find out what the budget is on a credit card. 
+
+GET operation is possible only for this request:
+End point for this operation: 
+{{baseUrl}}/v1/balance
